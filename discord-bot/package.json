@@ -1,0 +1,17 @@
+{
+  "name": "secure-discord-record-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A role-gated Discord bot that distributes spreadsheet records exactly once.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "create-example": "node scripts/create-example.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.6.1",
+    "xlsx": "^0.18.5"
+  }
+}
